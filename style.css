@@ -1,0 +1,63 @@
+/* Налаштування всієї сторінки */
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff8e7;/* Теплий кремовий фон */
+  color: #333333;
+}
+
+/* Шапка сайту */
+header {
+    background-color: #E8F3E8; /*світло зелений*/
+    color: darkgreen;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Посилання в меню */
+nav a {
+    color: white;
+    background-color: #E8F3E8;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Коли наводиш мишку на кнопку меню */
+nav a:hover {
+    background-color: #f0932b; /* Стає помаранчевим */
+}
+
+
+/* Головний банер */
+.box {
+    background-color: #E8F3E8;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    border: 3px solid #6ab04c;
+}
+
+
+.center {
+    text-align: center;
+}
+
+/* Картинка */
+img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
+}
+
+/* Підвал сайту */
+footer {
+    background-color: #535c68;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
